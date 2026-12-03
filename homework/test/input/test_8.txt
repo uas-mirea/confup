@@ -1,0 +1,6 @@
+(def number 0x40)
+(def dividend 0x17)
+(def divisor 0x05)
+
+root : #(sqrt number),
+remainder : #(mod dividend divisor)

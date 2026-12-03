@@ -1,0 +1,5 @@
+lowercase : 0xff,
+uppercase : 0XAB,
+mixed : 0x1a2B,
+small : 0x01,
+large : 0x7FFF

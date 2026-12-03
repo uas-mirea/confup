@@ -1,0 +1,10 @@
+company : $[
+    department : $[
+        team : $[
+            employees : 0x0A,
+            manager : 0x01
+        ],
+        budget : 0x100
+    ],
+    founded : 0x07E8
+]

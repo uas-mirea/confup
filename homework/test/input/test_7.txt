@@ -1,0 +1,5 @@
+(def width 0x0A)
+(def height 0x14)
+
+area : #(* width height),
+double : #(* width 0x02)

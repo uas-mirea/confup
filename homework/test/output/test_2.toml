@@ -1,0 +1,7 @@
+[server]
+port = 8080
+timeout = 30
+
+[database]
+connections = 10
+retries = 3

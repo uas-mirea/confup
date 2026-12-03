@@ -1,0 +1,5 @@
+(def first 0x10)
+(def second 0x20)
+
+result : #(+ first second),
+another : #(+ first 0x05)

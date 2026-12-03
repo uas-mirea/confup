@@ -1,0 +1,13 @@
+[application]
+[application.server]
+port = 8080
+workers = 4
+capacity = 50
+
+[application.storage]
+block_size = 16
+blocks = 1
+
+[statistics]
+total = 60
+remainder = 0

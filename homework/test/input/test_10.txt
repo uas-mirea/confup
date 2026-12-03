@@ -1,0 +1,21 @@
+C Production configuration
+
+(def base 0x0A)
+(def multiplier 0x05)
+(def size #(* base multiplier))
+
+application : $[
+    server : $[
+        port : 0x1F90,
+        workers : #(sqrt 0x10),
+        capacity : #(* base multiplier)
+    ],
+    storage : $[
+        block_size : #(+ base 0x06),
+        blocks : #(mod size 0x07)
+    ]
+],
+statistics : $[
+    total : #(+ size 0x0A),
+    remainder : #(mod size multiplier)
+]

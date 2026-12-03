@@ -1,0 +1,9 @@
+[company]
+founded = 2024
+
+[company.department]
+budget = 256
+
+[company.department.team]
+employees = 10
+manager = 1

@@ -1,0 +1,8 @@
+server : $[
+    port : 0x1F90,
+    timeout : 0x1E
+],
+database : $[
+    connections : 0x0A,
+    retries : 0x03
+]
